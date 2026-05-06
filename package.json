@@ -1,0 +1,30 @@
+{
+  "name": "merge-guard",
+  "version": "1.0.0",
+  "description": "Lightweight deep merge utility for JavaScript objects",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "merge",
+    "deep-merge",
+    "object",
+    "utility",
+    "assign",
+    "extend"
+  ],
+  "author": "Cutter Bruce <cutterdbruce@gmail.com> (https://bitforge.studio)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TheeCryptoChad/merge-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TheeCryptoChad/merge-guard/issues"
+  },
+  "homepage": "https://github.com/TheeCryptoChad/merge-guard#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
