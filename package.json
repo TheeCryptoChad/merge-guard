@@ -1,5 +1,5 @@
 {
-  "name": "merge-guard",
+  "name": "@theecryptochad/merge-guard",
   "version": "1.0.0",
   "description": "Lightweight deep merge utility for JavaScript objects",
   "main": "index.js",
@@ -26,5 +26,8 @@
   "homepage": "https://github.com/TheeCryptoChad/merge-guard#readme",
   "engines": {
     "node": ">=12.0.0"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }
