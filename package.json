@@ -1,6 +1,6 @@
 {
   "name": "@theecryptochad/merge-guard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lightweight deep merge utility for JavaScript objects",
   "main": "index.js",
   "scripts": {
